@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dee Entertainer | Creative Director & Visual Strategist</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon_io/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_io/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon_io/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon_io/android-chrome-512x512.png">
+    <link rel="manifest" href="assets/favicon_io/site.webmanifest">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">DEE <span>ENTERTAINER</span></div>
+        <ul class="nav-links">
+            <li><a href="#gallery">Portfolio</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Crafting <span>Visual Stories</span></h1>
+            <p>Creative Director | Content Strategist | Movement Specialist</p>
+            <div class="hero-btns">
+                <a href="#contact" class="btn">Start a Project</a>
+            </div>
+        </div>
+    </header>
+
+   <section id="gallery" class="section">
+    <h2 class="title">Featured <span>Portfolio</span></h2>
+    <div class="grid portfolio-grid">
+        
+        <div class="card video-card" data-video="assets/david_theentertainer_063da465_1.mp4">
+            <video autoplay muted loop playsinline poster="assets/images/thumb1.jpg">
+                <source src="assets/david_theentertainer_063da465_1.mp4" type="video/mp4">
+            </video>
+            <div class="play-overlay">▶</div>
+        </div>
+
+        <div class="card video-card" data-video="assets/david_theentertainer_1ae46533_1.mp4">
+            <video autoplay muted loop playsinline poster="assets/images/thumb2.jpg">
+                <source src="assets/david_theentertainer_1ae46533_1.mp4" type="video/mp4">
+            </video>
+            <div class="play-overlay">▶</div>
+        </div>
+
+        <div class="card video-card" data-video="assets/david_theentertainer_85ac8084_1.mp4">
+            <video autoplay muted loop playsinline poster="assets/images/thumb3.jpg">
+                <source src="assets/david_theentertainer_85ac8084_1.mp4" type="video/mp4">
+            </video>
+            <div class="play-overlay">▶</div>
+        </div>
+
+        <div class="card video-card" data-video="assets/david_theentertainer_a3034f54_1.mp4">
+            <video autoplay muted loop playsinline poster="assets/images/thumb4.jpg">
+                <source src="assets/david_theentertainer_a3034f54_1.mp4" type="video/mp4">
+            </video>
+            <div class="play-overlay">▶</div>
+        </div>
+
+        <div class="card video-card" data-video="assets/ent.creator_93dcab17_1.mp4">
+            <video autoplay muted loop playsinline poster="assets/images/thumb5.jpg">
+                <source src="assets/ent.creator_93dcab17_1.mp4" type="video/mp4">
+            </video>
+            <div class="play-overlay">▶</div>
+        </div>
+
+        <div class="card video-card" data-video="assets/priesttt_d_brand_fe34e28b_1.mp4">
+            <video autoplay muted loop playsinline poster="assets/images/thumb6.jpg">
+                <source src="assets/priesttt_d_brand_fe34e28b_1.mp4" type="video/mp4">
+            </video>
+            <div class="play-overlay">▶</div>
+        </div>
+
+    </div>
+</section>
+
+<div class="modal" id="video-modal">
+    <span class="close-modal">&times;</span>
+    <div class="modal-content">
+        <video id="main-video-player" controls playsinline>
+            <source src="" type="video/mp4">
+        </video>
+    </div>
+</div>
+
+    <section id="services" class="section dark-bg">
+        <h2 class="title">My <span>Expertise</span></h2>
+        <div class="grid services-grid">
+            <div class="service-box">
+                <div class="icon">🎬</div>
+                <h3>Creative Directing</h3>
+                <p>Overseeing the artistic vision of your project from concept to final cut, ensuring every detail aligns with your brand's core message.</p>
+            </div>
+            <div class="service-box">
+                <div class="icon">📸</div>
+                <h3>Content Creation</h3>
+                <p>Producing scroll-stopping digital assets tailored for modern platforms, specializing in high-end video and viral-ready visuals.</p>
+            </div>
+            <div class="service-box">
+                <div class="icon">📈</div>
+                <h3>Social Media Management</h3>
+                <p>Data-driven community growth. I manage your digital presence with strategic trend analysis and consistent engagement tactics.</p>
+            </div>
+            <div class="service-box">
+                <div class="icon">🚶</div>
+                <h3>Movement Directing</h3>
+                <p>Refining presence and body language for camera. I direct how subjects move within a frame to maximize emotional impact and aesthetic flow.</p>
+            </div>
+        </div>
+    </section>
+
+   <section id="contact" class="section">
+    <h2 class="title">Book <span>A Consultation</span></h2>
+    <div class="contact-container" id="contact-area">
+        <form id="booking-form" action="https://formspree.io/f/xnjljwpw" method="POST">
+            <div class="form-group">
+                <input type="text" name="Client Name" id="client-name" placeholder="Full Name" required>
+                <input type="email" name="Email Address" placeholder="Email Address" required>
+            </div>
+            
+            <select name="Service Requested" id="client-service" required>
+                <option value="" disabled selected>Select Primary Service</option>
+                <option value="Creative Directing">Creative Directing</option>
+                <option value="Content Creation">Content Creation</option>
+                <option value="Social Media">Social Media Management</option>
+                <option value="Movement Directing">Movement Directing</option>
+            </select>
+            
+            <textarea name="Project Details" id="client-message" placeholder="Tell me about your project goals..." rows="5" required></textarea>
+            <input type="text" name="_gotcha" style="display:none">
+            <div class="btn-group">
+                <button type="submit" id="form-submit-btn" class="btn">Send Inquiry</button>
+            <a href="#" id="form-whatsapp-btn" class="btn whatsapp-style">WhatsApp</a>
+            </div>
+        </form>
+    </div>
+</section>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 DEE ENTERTAINER. All Rights Reserved.</p>
+    </footer>
+
+    <div class="modal" id="video-modal">
+        <span class="close">&times;</span>
+        <div class="modal-content">
+            <div id="video-player"></div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
